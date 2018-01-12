@@ -5,6 +5,6 @@ The current [VTS GUI](http://www.virtualphotonics.org/software-silverlight-gui) 
 This WPF GUI is a port of the Silverlight application to WPF (Windows Presentation Foundation) that uses the VTS library from [NuGet](https://www.nuget.org/packages/VirtualPhotonics.Vts/). It has all the functionality of the Silverlight GUI and runs on the Windows platform.
 
 ## Getting Started
-In Visual Studio 2010, 2013 or 2015, open the file <Vts.Gui.Wpf dir> Vts.Gui.Wpf.sln
+In Visual Studio 2010, 2013, 2015 or 2017 open the file <Vts.Gui.Wpf dir> Vts.Gui.Wpf.sln
 
 Rebuild the application to bring in the nuget packages and run the application.
