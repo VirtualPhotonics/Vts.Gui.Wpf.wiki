@@ -16,6 +16,4 @@ Clone the source code from GitHub:
 
 * Type ``` git clone https://github.com/VirtualPhotonics/Vts.Gui.Wpf.git```
 
-![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash-clone.png)
-
 * Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts.Gui.Wpf/Vts.Gui.Wpf.sln
