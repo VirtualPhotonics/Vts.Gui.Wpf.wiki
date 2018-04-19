@@ -1,4 +1,5 @@
 ### WPF Application
+* [Getting Started](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started)
 * [Download](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Downloads)
 * [Latest Release](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
