@@ -5,4 +5,4 @@
 ### Release Notes
 This is the White List version of the software, that hides the features that are a work in progress.
 
-The functionality mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
+The functionality of this Desktop application mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
