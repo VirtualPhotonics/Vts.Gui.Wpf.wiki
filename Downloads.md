@@ -4,7 +4,7 @@
 
 ### Release Notes
 * Disabled the ability to change Simulation Input while the simulation is running.
-* Added a folder selector to the track changes checkbox to allow the user to select a location to save the statistics.txt file.
+* Added a folder selector to the Track statistics checkbox to allow the user to select a location to save the statistics.txt file.
 * Added error handling when Monte Carlo simulation inputs are invalid.
 * Added support for all downloadable infiles.  If the infile does not specify an R(rho) or Fluence(rho,z), then a log message indicates that no plots will be presented after the simulation runs.  The user can still save the results and those will include all detectors specified in the infile.
 * Added missing MATLAB files to the saved simulation data that were available in the Silverlight version.
