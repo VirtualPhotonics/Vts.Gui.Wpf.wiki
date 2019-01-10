@@ -5,18 +5,15 @@
 # **Analytic Model Descriptions:**
 **A. R(rho): Provides solutions for the spatially-resolved diffuse reflectance**
 1. **Standard Diffusion (Analytic - Distributed Line Source):**
-This option provides the R(rho) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient mu_t'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000.
-
- **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
+This option provides the R(rho) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient mu_t'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000. <br/>
+**References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
 Spott and Svaasand. “Collimated light sources in the diffusion approximation”, Applied Optics 39(34):6453-6465, 2000.
 2. **Standard Diffusion (Analytic - Point Source):**
-This option provides the R(rho) for a single isotropic point source located at a depth of the transport mean free path (l*) within the medium. The solution is constructed from a linear superposition of the infinite medium Greens function within a source-image configuration developed by Haskell et al., 1994 to satisfy a zero fluence conditions at an extrapolated boundary.
-
- **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
+This option provides the R(rho) for a single isotropic point source located at a depth of the transport mean free path (l*) within the medium. The solution is constructed from a linear superposition of the infinite medium Greens function within a source-image configuration developed by Haskell et al., 1994 to satisfy a zero fluence conditions at an extrapolated boundary. <br/>
+**References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
 3. **Standard Diffusion (Analytic - Distributed Gaussian Source):**
-This option provides the R(rho) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mu_t'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation
-
- **References:** Carp, Prahl, and Venugopalan. Radiative transport in the delta-P1 approximation: accuracy of fluence rate and optical penetration depth predictions in turbid semi-infinite media”, Journal of Biomedical Optics 9(3):632-647, 2004.
+This option provides the R(rho) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mu_t'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation <br/>
+**References:** Carp, Prahl, and Venugopalan. Radiative transport in the delta-P1 approximation: accuracy of fluence rate and optical penetration depth predictions in turbid semi-infinite media”, Journal of Biomedical Optics 9(3):632-647, 2004.
 **B. R(rho,t): Provides both spatially- and temporally- resolved diffuse reflectance.**
 1.** Distributed Line Source:**
 Performs the same calculation as in case A.1. but uses the spatially- and temporally-resolved Green's function (see Kienle and Patterson, 1997)
