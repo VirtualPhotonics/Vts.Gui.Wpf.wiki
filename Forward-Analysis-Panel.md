@@ -8,18 +8,21 @@
 This option provides the R(rho) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient mu_t'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000. <br/>
 **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
 Spott and Svaasand. “Collimated light sources in the diffusion approximation”, Applied Optics 39(34):6453-6465, 2000.
+
 2. **Standard Diffusion (Analytic - Point Source):**
 This option provides the R(rho) for a single isotropic point source located at a depth of the transport mean free path (l*) within the medium. The solution is constructed from a linear superposition of the infinite medium Greens function within a source-image configuration developed by Haskell et al., 1994 to satisfy a zero fluence conditions at an extrapolated boundary. <br/>
 **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
+
 3. **Standard Diffusion (Analytic - Distributed Gaussian Source):**
 This option provides the R(rho) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mu_t'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation <br/>
 **References:** Carp, Prahl, and Venugopalan. Radiative transport in the delta-P1 approximation: accuracy of fluence rate and optical penetration depth predictions in turbid semi-infinite media”, Journal of Biomedical Optics 9(3):632-647, 2004.
+
 **B. R(rho,t): Provides both spatially- and temporally- resolved diffuse reflectance.**
 1.** Distributed Line Source:**
 Performs the same calculation as in case A.1. but uses the spatially- and temporally-resolved Green's function (see Kienle and Patterson, 1997)
 2. **Point Source:**
 Performs the same calculation as in the case of A.2. but uses the spatially- and temporally-resolved Green's function of Kienle and Patterson, 1997) The same source image configuration used in A.2. is used to satisfy the Extrapolated Boundary Condition
-3. **Gaussian: Not yet implemented**
+3. **Gaussian: Not yet implemented** <br/>
 **References:** Kienle and Patterson. ”Improved solutions of the steady-state and the time-resolved diffusion equations for reflectance from a semi-infinite turbid medium”, Journal of the Optical Society of America A 14(1):246-254, 1997.
 
 **C. R(rho,ft): Provides spatially-resolved diffuse reflectance in the temporal frequency domain.**
@@ -27,11 +30,9 @@ Performs the same calculation as in the case of A.2. but uses the spatially- and
 Same as in A.1. and B.1. but uses the a frequency domain Green's function described in Kienle et al 1997, 1998
 2. **Point Source:**
 Performs the same calculation as in the case of A.2. but uses the spatially- and temporally-resolved Green's function of Kienle et al, 1997, 1998) The same source image configuration used in A.2. is used to satisfy the Extrapolated Boundary Condition Kienle PMB 42 1997, Kienle AO 37(4) 1998 - Source Image solutions of infinite media Green's Function, EBC
-3. **Gaussian: Not yet implemented**
-**References:** Kienle and Patterson. ”Determination of the optical properties of semi-infinite turbid media from frequency-domain reflectance close to the source”, Physics in Medicine and Biology 42(9):1801-1819, 1997.
-
+3. **Gaussian: Not yet implemented** <br/>
+**References:** Kienle and Patterson. ”Determination of the optical properties of semi-infinite turbid media from frequency-domain reflectance close to the source”, Physics in Medicine and Biology 42(9):1801-1819, 1997. <br/>
 Kienle et al. “Noninvasive determination of the optical properties of two-layered turbid media”, Applied Optics 37(4):779-791, 1998.
-
 
 **D. R(fx): Provides results for the spatially resolved diffuse reflectance in the spatial frequency domain (i.e., the spatial Fourier transform of A.)**
 1. **SDA:**
@@ -41,13 +42,12 @@ Provide the prediction developed by Cuccia et al, Journal of Biomedical Optics, 
 Takes the result from B.1. for R(rho,t) and applies a Hankel transform using a digital filter algorithm.
 2. **Point Source:**
 Takes the result from B.2. for R(rho,t) and applies a Hankel transform using a digital filter algorithm.
-3. **Gaussian: Not yet implemented**
-References: Anderson, W. L., 1979, Computer Program Numerical Integration of Related Hankel Transforms of Orders 0 and 1 by Adaptive Digital Filtering. Geophysics, 44(7):1287-1305.
+3. **Gaussian: Not yet implemented** <br/>
+**References:** Anderson, W. L., 1979, Computer Program Numerical Integration of Related Hankel Transforms of Orders 0 and 1 by Adaptive Digital Filtering. Geophysics, 44(7):1287-1305.
 
 **F. R(fx, ft): Provides the spatially- and temporally-resolved diffuse reflectance in the spatial and temporal frequency domain**
-1. Modifies approach outlined in Pham et al 2000 to include spatial modulation, as described in Cuccia et al JBO March/April 2009
-References: Pham et al. “Quantifying the properties of two-layer turbid media with frequency-domain diffuse reflectance”, Applied Optics 39(25):4733-4745, 2000.
-
+1. Modifies approach outlined in Pham et al 2000 to include spatial modulation, as described in Cuccia et al JBO March/April 2009 <br/>
+**References:** Pham et al. “Quantifying the properties of two-layer turbid media with frequency-domain diffuse reflectance”, Applied Optics 39(25):4733-4745, 2000. <br/>
 Cuccia et al. “Quantitation and mapping of tissue optical properties using modulated imaging”, Journal of Biomedical Optics 14(2):024012, 2009.
 
 # **Monte Carlo Descriptions:**
@@ -64,7 +64,7 @@ Provides the diffuse reflectance in the spatial frequency domain by summing the 
 5. ****Temporally-resolved spatial frequency domain Reflectance  \mathbf{R(fx,t)}:****
 Provides the time-resolved diffuse reflectance in the spatial frequency domain by applying a Hankel transform to the R(ρ,t) provided by A.2.
 6. **Spatial and Temporal frequency domain Reflectance\mathbf{R(fx,ft)}:**
-Provides the spatially- and temporally-resolved diffuse reflectance in the spatial and temporal frequency domain by taking the Fourier transform of the R(fx,t) result provided in A.5.
+Provides the spatially- and temporally-resolved diffuse reflectance in the spatial and temporal frequency domain by taking the Fourier transform of the R(fx,t) result provided in A.5. <br/>
 **References:** Kienle and Patterson. ”Determination of the optical properties of turbid media from a single Monte Carlo simulation”, Physics in Medicine and Biology 41(10):2221-2227, 1996.
 
 **Partial Derivatives:** \partial R/\partial \mu_a, \partial R/\partial \mu'_s, \partial R/\partial g, \partial R/\partial n: Provides estimates for the derivative of reflectance with respect to the optical properties μa, μ's, g, refractive index (n), or the independent variable (the variable on the x-axis of the plot) .... by applying a first-order finite difference approximation.
@@ -82,5 +82,5 @@ Provides the diffuse reflectance in the spatial frequency domain by summing the 
 5. **Temporally-resolved spatial frequency domain Reflectance  \mathbf{R(fx,t)}:**
 Provides the time-resolved diffuse reflectance in the spatial frequency domain by applying the procedure described by Kienle and Patterson on the adaptively binned database obtained from a photon by photon Hankel transform of the photons biographies generated with the reference MC simulation. The reference reflectance "R(fx,t)" covers the range [0-10] /mm in spatial frequency and the range [0-20] ns in time.
 6. **Spatial and Temporal frequency domain Reflectance\mathbf{R(fx,ft)}:**
-Provides the spatially- and temporally-resolved diffuse reflectance in the spatial and temporal frequency domain by taking the Fourier transform of the R(fx,t) result provided in B.5.
+Provides the spatially- and temporally-resolved diffuse reflectance in the spatial and temporal frequency domain by taking the Fourier transform of the R(fx,t) result provided in B.5. <br/>
 **References:** M. Martinell, A. Gardner, D. Cuccia, C. Hayakawa, J. Spanier and V. Venugopalan. ”Analysis of single Monte Carlo methods for prediction of reflectance from turbid media”, Optics Express 19(20):19627-42, 2011.
