@@ -22,7 +22,8 @@ This option provides the R(rho) for a Gaussian beam of finite width which provid
 Performs the same calculation as in case A.1. but uses the spatially- and temporally-resolved Green's function (see Kienle and Patterson, 1997)
 2. **Point Source:**
 Performs the same calculation as in the case of A.2. but uses the spatially- and temporally-resolved Green's function of Kienle and Patterson, 1997) The same source image configuration used in A.2. is used to satisfy the Extrapolated Boundary Condition
-3. **Gaussian: Not yet implemented** <br/>
+3. **Gaussian: Not yet implemented** 
+
 **References:** Kienle and Patterson. ”Improved solutions of the steady-state and the time-resolved diffusion equations for reflectance from a semi-infinite turbid medium”, Journal of the Optical Society of America A 14(1):246-254, 1997.
 
 **C. R(rho,ft): Provides spatially-resolved diffuse reflectance in the temporal frequency domain.**
@@ -30,7 +31,8 @@ Performs the same calculation as in the case of A.2. but uses the spatially- and
 Same as in A.1. and B.1. but uses the a frequency domain Green's function described in Kienle et al 1997, 1998
 2. **Point Source:**
 Performs the same calculation as in the case of A.2. but uses the spatially- and temporally-resolved Green's function of Kienle et al, 1997, 1998) The same source image configuration used in A.2. is used to satisfy the Extrapolated Boundary Condition Kienle PMB 42 1997, Kienle AO 37(4) 1998 - Source Image solutions of infinite media Green's Function, EBC
-3. **Gaussian: Not yet implemented** <br/>
+3. **Gaussian: Not yet implemented** 
+
 **References:** Kienle and Patterson. ”Determination of the optical properties of semi-infinite turbid media from frequency-domain reflectance close to the source”, Physics in Medicine and Biology 42(9):1801-1819, 1997. <br/>
 Kienle et al. “Noninvasive determination of the optical properties of two-layered turbid media”, Applied Optics 37(4):779-791, 1998.
 
