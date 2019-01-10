@@ -17,8 +17,8 @@ This option provides the R(rho) for a single isotropic point source located at a
 This option provides the R(rho) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mu_t'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation <br/>
 **References:** Carp, Prahl, and Venugopalan. Radiative transport in the delta-P1 approximation: accuracy of fluence rate and optical penetration depth predictions in turbid semi-infinite media”, Journal of Biomedical Optics 9(3):632-647, 2004.
 
-**B. R(rho,t): Provides both spatially- and temporally- resolved diffuse reflectance.**
-1.** Distributed Line Source:**
+**B. R(rho,t): Provides both spatially- and temporally- resolved diffuse reflectance**
+1. ** Distributed Line Source:**
 Performs the same calculation as in case A.1. but uses the spatially- and temporally-resolved Green's function (see Kienle and Patterson, 1997)
 2. **Point Source:**
 Performs the same calculation as in the case of A.2. but uses the spatially- and temporally-resolved Green's function of Kienle and Patterson, 1997) The same source image configuration used in A.2. is used to satisfy the Extrapolated Boundary Condition
