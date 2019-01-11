@@ -1,6 +1,6 @@
 ### WPF Application
 * [Getting Started](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started)
-* [Software](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Forward-Analysis-Panel)
+* [Software](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Software)
    * [Spectral Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Spectral-Panel)
    * [Forward/Analysis Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Forward-Analysis-Panel)
    * [Fluence/Interrogation Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Fluence-Interrogation-Panel)
