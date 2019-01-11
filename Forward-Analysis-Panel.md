@@ -42,9 +42,9 @@ Provide the prediction developed by Cuccia et al, Journal of Biomedical Optics, 
 
 **E. R(fx, t): Provides results for temporally-resolved reflectance in the spatial frequency (Fourier-domain).**
 1. **Distributed Line Source:**
-Takes the result from B.1. for R(rho,t) and applies a Hankel transform using a digital filter algorithm.
+Takes the result from B.1. for R(ρ,t) and applies a Hankel transform using a digital filter algorithm.
 2. **Point Source:**
-Takes the result from B.2. for R(rho,t) and applies a Hankel transform using a digital filter algorithm.
+Takes the result from B.2. for R(ρ,t) and applies a Hankel transform using a digital filter algorithm.
 3. **Gaussian: Not yet implemented** 
 
 **References:** Anderson, W. L., 1979, Computer Program Numerical Integration of Related Hankel Transforms of Orders 0 and 1 by Adaptive Digital Filtering. Geophysics, 44(7):1287-1305.
@@ -57,7 +57,7 @@ Cuccia et al. “Quantitation and mapping of tissue optical properties using mod
 
 ### **Monte Carlo Descriptions:**
 A. **Scaled Monte Carlo - Basic (g=0.8, n=1.4):**
-We provide Monte Carlo results by running a single Monte Carlo simulation with \mu^{ }_a = 0, \mu^{\prime}_s = 1/mm, and g = 0.8 for a refractive-index mismatch of 1.4 and use the technique described by Kienle and Patterson, 1996 to rescale the results for the time and/or locations of interest. The reference Monte Carlo database results from the simulation of 100 million photons and spans \rho\in[0,40]mm and t\in[0,4]ns. The simulation is binned uniformly in space and time at 0.2mm and 5ps intervals, respectively. Linear interpolation is used to obtain the model results at desired values of the independent variable(s).
+We provide Monte Carlo results by running a single Monte Carlo simulation with mua = 0, mus' = 1/mm, and g = 0.8 for a refractive-index mismatch of 1.4 and use the technique described by Kienle and Patterson, 1996 to rescale the results for the time and/or locations of interest. The reference Monte Carlo database results from the simulation of 100 million photons and spans ρ in [0,40]mm and t in [0,4]ns. The simulation is binned uniformly in space and time at 0.2mm and 5ps intervals, respectively. Linear interpolation is used to obtain the model results at desired values of the independent variable(s).
 1. **Spatially-resolved Reflectance R(ρ):**
 Provides solutions for the spatially-resolved diffuse reflectance by summing the R(ρ,t) result over all t.
 2. **Spatially- and Temporally-resolved Reflectance R(ρ,t)**:
@@ -76,7 +76,7 @@ Provides the spatially- and temporally-resolved diffuse reflectance in the spati
 **Partial Derivatives:** partial R/partial mua, partial R/partial mus', partial R/partial g, partial R/partial n: Provides estimates for the derivative of reflectance with respect to the optical properties μa, μ's, g, refractive index (n), or the independent variable (the variable on the x-axis of the plot) .... by applying a first-order finite difference approximation.
 
 **B. Scaled Monte Carlo - NURBS (g=0.8, n=1.4):**
-This implements a variation on the Monte Carlo - Basic algorithm described above where the Monte Carlo reference simulation is the same but adaptive binning is used to ensure the same number of detected photons reside in each bin. This serves to ensure that the relative variance is uniform across all bins. Additional constraints were added to ensure that the change in reflectance between adjacent bins would not exceed 10% and that the mean distance/time between bins did not exceed 0.2mm and 20ps, respectively. This resulted in a database with 436 bins in ρ and 826 bins in time. The Monte Carlo database used spans \rho\in[0,100]mm and t\in[0,20]ns. Moreover, interpolation using NURBS (non-uniform rational b-splines) is used to obtain the model results at desired values of the independent variable(s). Both the adaptive binning and NURBS interpolation serve to provide more accurate results. This algorithm is described in Martinelli et al., 2011.
+This implements a variation on the Monte Carlo - Basic algorithm described above where the Monte Carlo reference simulation is the same but adaptive binning is used to ensure the same number of detected photons reside in each bin. This serves to ensure that the relative variance is uniform across all bins. Additional constraints were added to ensure that the change in reflectance between adjacent bins would not exceed 10% and that the mean distance/time between bins did not exceed 0.2mm and 20ps, respectively. This resulted in a database with 436 bins in ρ and 826 bins in time. The Monte Carlo database used spans  ρ in [0,100]mm and t in [0,20]ns. Moreover, interpolation using NURBS (non-uniform rational b-splines) is used to obtain the model results at desired values of the independent variable(s). Both the adaptive binning and NURBS interpolation serve to provide more accurate results. This algorithm is described in Martinelli et al., 2011.
 1. **Spatially-resolved Reflectance R(ρ):**
 Provides solutions for the spatially-resolved diffuse reflectance by analytical integration of the NURBS curves along the time dimension.
 2. **Spatially- and Temporally-resolved Reflectance R(ρ,t):**
