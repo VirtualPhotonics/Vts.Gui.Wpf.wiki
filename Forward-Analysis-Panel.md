@@ -1,6 +1,6 @@
 ## **Forward/Analysis Panel**
 
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Forward-Analysis-Panel.png width="10")
+![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Forward-Analysis-Panel.png)
 
 1. Solvers: Implements the Analytic Models and Monte Carlo
 
