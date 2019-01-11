@@ -1,8 +1,8 @@
 ## **Forward/Analysis Panel**
 
-1. Solvers: Implements the Analytic Models and Monte Carlo
-
 ![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Forward-Analysis-Panel.png)
+
+1. Solvers: Implements the Analytic Models and Monte Carlo
 
 ## **Analytic Model Descriptions:**
 **A. R(ρ): Provides solutions for the spatially-resolved diffuse reflectance**
