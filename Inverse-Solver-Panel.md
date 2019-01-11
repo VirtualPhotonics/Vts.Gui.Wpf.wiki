@@ -2,7 +2,7 @@
 
 ## **Inverse Solver Panel**
 
-1. **Solvers:** The solvers used for the Forward and Inverse solver selections implement the Analytic Models and scaled Monte Carlo described on the Forward/Analysis Panel.
+1. **Solvers:** The solvers used for the Forward and Inverse Solver selections implement the Analytic Models and scaled Monte Carlo described on the Forward/Analysis Panel.
 
 2. **Optimization algorithm:** All optimizations are performed using the established Levenberg-Marquardt algorithm.
 
