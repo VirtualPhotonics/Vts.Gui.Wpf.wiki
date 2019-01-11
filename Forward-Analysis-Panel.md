@@ -2,6 +2,8 @@
 
 1. Solvers: Implements the Analytic Models and Monte Carlo
 
+![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Forward-Analysis-Panel.png)
+
 ## **Analytic Model Descriptions:**
 **A. R(ρ): Provides solutions for the spatially-resolved diffuse reflectance**
 1. **Standard Diffusion (Analytic - Distributed Line Source):**
