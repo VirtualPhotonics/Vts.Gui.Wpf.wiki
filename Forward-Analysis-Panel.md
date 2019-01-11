@@ -5,7 +5,7 @@
 ## **Analytic Model Descriptions:**
 **A. R(ρ): Provides solutions for the spatially-resolved diffuse reflectance**
 1. **Standard Diffusion (Analytic - Distributed Line Source):**
-This option provides the R(ρ) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient \u_t'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000. <br/>
+This option provides the R(ρ) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient mut'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000. <br/>
 **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
 Spott and Svaasand. “Collimated light sources in the diffusion approximation”, Applied Optics 39(34):6453-6465, 2000.
 
@@ -14,7 +14,7 @@ This option provides the R(ρ) for a single isotropic point source located at a 
 **References:** Haskell et al, ”Boundary conditions for the diffusion equation in radiative transfer”, Journal of the Optical Society of America A 11(10):2727-2741, 1994.
 
 3. **Standard Diffusion (Analytic - Distributed Gaussian Source):**
-This option provides the R(ρ) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mu_t'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation <br/>
+This option provides the R(ρ) for a Gaussian beam of finite width which provides a source that decays exponentially with depth according to the reduced total atenuation coefficient mut'. The solution procedure follows that provided in Carp et al, 2004 but implements the standard diffusion rather than the delta-P1 approximation <br/>
 **References:** Carp, Prahl, and Venugopalan. Radiative transport in the delta-P1 approximation: accuracy of fluence rate and optical penetration depth predictions in turbid semi-infinite media”, Journal of Biomedical Optics 9(3):632-647, 2004.
 
 **B. R(ρ,t): Provides both spatially- and temporally- resolved diffuse reflectance**
@@ -40,7 +40,7 @@ Kienle et al. “Noninvasive determination of the optical properties of two-laye
 1. **SDA:**
 Provide the prediction developed by Cuccia et al, Journal of Biomedical Optics, March/April 2009
 
-**E. R(fx, t): Provids results for temporally-resolved reflectance in the spatial frequency (Fourier-domain).**
+**E. R(fx, t): Provides results for temporally-resolved reflectance in the spatial frequency (Fourier-domain).**
 1. **Distributed Line Source:**
 Takes the result from B.1. for R(rho,t) and applies a Hankel transform using a digital filter algorithm.
 2. **Point Source:**
@@ -73,7 +73,7 @@ Provides the spatially- and temporally-resolved diffuse reflectance in the spati
 
 **References:** Kienle and Patterson. ”Determination of the optical properties of turbid media from a single Monte Carlo simulation”, Physics in Medicine and Biology 41(10):2221-2227, 1996.
 
-**Partial Derivatives:** \delta R/\delta \mu_a, \delta R/\delta \mu'_s, \delta R/\delta g, \delta R/\delta n: Provides estimates for the derivative of reflectance with respect to the optical properties μa, μ's, g, refractive index (n), or the independent variable (the variable on the x-axis of the plot) .... by applying a first-order finite difference approximation.
+**Partial Derivatives:** partial R/partial mua, partial R/partial mus', partial R/partial g, partial R/partial n: Provides estimates for the derivative of reflectance with respect to the optical properties μa, μ's, g, refractive index (n), or the independent variable (the variable on the x-axis of the plot) .... by applying a first-order finite difference approximation.
 
 **B. Scaled Monte Carlo - NURBS (g=0.8, n=1.4):**
 This implements a variation on the Monte Carlo - Basic algorithm described above where the Monte Carlo reference simulation is the same but adaptive binning is used to ensure the same number of detected photons reside in each bin. This serves to ensure that the relative variance is uniform across all bins. Additional constraints were added to ensure that the change in reflectance between adjacent bins would not exceed 10% and that the mean distance/time between bins did not exceed 0.2mm and 20ps, respectively. This resulted in a database with 436 bins in ρ and 826 bins in time. The Monte Carlo database used spans \rho\in[0,100]mm and t\in[0,20]ns. Moreover, interpolation using NURBS (non-uniform rational b-splines) is used to obtain the model results at desired values of the independent variable(s). Both the adaptive binning and NURBS interpolation serve to provide more accurate results. This algorithm is described in Martinelli et al., 2011.
