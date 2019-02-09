@@ -1,4 +1,4 @@
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Spectral-Panel.png)
+![Spectral Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Spectral-Panel.png)
 
 ### **Spectral Panel**
 
