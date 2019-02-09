@@ -1,4 +1,4 @@
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Monte-Carlo-Panel.png)
+![Monte Carlo Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Monte-Carlo-Panel.png)
 
 ## **Monte Carlo Panel**
 
