@@ -1,4 +1,4 @@
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Inverse-Solver-Panel.png)
+![Inverse Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Inverse-Solver-Panel.png)
 
 ## **Inverse Solver Panel**
 
