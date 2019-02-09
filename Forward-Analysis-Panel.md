@@ -1,4 +1,4 @@
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Forward-Analysis-Panel.png)
+![Forward Analysis Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Forward-Analysis-Panel.png)
 
 ## **Forward/Analysis Panel**
 
