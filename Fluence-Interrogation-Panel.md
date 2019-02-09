@@ -1,4 +1,4 @@
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/WPF-Fluence-Interrogation-Panel.png)
+![Fluence Interrogation Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Fluence-Interrogation-Panel.png)
 
 ### **Fluence/Interrogation Solver Panel:**
 
