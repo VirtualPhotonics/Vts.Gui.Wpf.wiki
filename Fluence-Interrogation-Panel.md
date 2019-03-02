@@ -17,7 +17,8 @@ Schotland, J.C., Haselgrove, J.C., and Leigh, J.S., ”Photon Hitting Density”
 
 Feng, Zeng, Chance. ”Photon migration in the presence of a single defect: a perturbation analysis” Applied Optics, 34(19):3826-3837, 1995.
 
-### To plot exported 2D data, use the following MATLAB script code:
+### To plot exported 2D data
+The exported data is a text file with the X values on the first line, the Y values on the second line and the Map files in row major format on the third line.  To replot this text file, use the following MATLAB script code:
 ```matlab script
 % this script replots the data that is exported from the Fluence/Interrogation Solver Panel
 % input: saved text file, e.g. fluence.txt
