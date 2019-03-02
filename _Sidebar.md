@@ -2,10 +2,10 @@
 * [Getting Started](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started)
 * [Software](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Software)
    * [Spectral Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Spectral-Panel)
-   * [Forward/Analysis Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Forward-Analysis-Panel)
-   * [Fluence/Interrogation Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Fluence-Interrogation-Panel)
+   * [Forward Solver/Analysis Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Forward-Analysis-Panel)
+   * [Fluence/Interrogation Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Fluence-Interrogation-Panel)
    * [Inverse Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Inverse-Solver-Panel)
-   * [Monte Carlo Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Monte-Carlo-Panel)
+   * [Monte Carlo Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Monte-Carlo-Panel)
 * [Latest Download](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Download)
 * [Releases](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
