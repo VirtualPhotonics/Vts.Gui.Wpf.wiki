@@ -1,6 +1,6 @@
 ### To plot exported Plot View data
 The exported data is a text file with a header, then the X and Y values are the first two tab-delimited columns.  To replot this text file, use the following MATLAB script code:
-'''matlab script
+```matlab script
 % this script replots the data that is exported from the Plot View
 % input: saved text file, e.g. ROfRho.txt 
 data=readtable('ROfRho.txt','Delimiter','\t','HeaderLines',6);
@@ -11,7 +11,7 @@ plot(xValues,yValues,'ro-');
 axis([min(xValues) max(xValues), min(yValues) max(yValues)]);
 xlabel('rho [mm]');
 ylabel('Reflectance');
-'''
+```
 
 ### To plot exported Map View data
 The exported data is a text file with the X values on the first line, the Y values on the second line and the Map files in row major format on the third line.  To replot this text file, use the following MATLAB script code:
