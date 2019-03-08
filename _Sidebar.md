@@ -6,6 +6,7 @@
    * [Fluence/Interrogation Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Fluence-Interrogation-Panel)
    * [Inverse Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Inverse-Solver-Panel)
    * [Monte Carlo Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Monte-Carlo-Panel)
+   * [Exporting Data](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data)
 * [Latest Download](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Download)
 * [Releases](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
