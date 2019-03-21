@@ -26,7 +26,7 @@ This selection dropdown will let you change the colormap of the map view. The ch
 * Binary
 
 #### **Export As Image**
-This button will export the current map view as an image file. It will bring up a file save dialog where you can enter a name and save the image locally.
+Clicking this button will bring up a file save dialog where you can enter an image filename and save the map as an image. 
 
 #### **Export Data**
-This button will export the map data as a text file, for more information about processing this file see [Exporting Data](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data).
+Clicking this button will bring up a file save dialog where you can enter a filename to save the map data as a text file. For more information about processing this file see [Exporting Data](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data).
