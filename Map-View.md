@@ -4,9 +4,10 @@
 
 The tab for map view will appear on the right of the application when there is a map view.
 
-There is an icon in the tab next to the Map View label that when clicked will pop out a separate window containing the current map. The main map can then be recreated. This feature will allow you to compare several maps.
+At the top of the plot in the tab next to the Map View label there is an icon ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.png) that when clicked will pop out a separate window containing the current map. The main map can then be recreated. This feature will allow you to compare several maps.
 
 #### **Mean Depth**
+The mean depth is calculated using the data from the map plotted.  A probability density function over z (depth) p(z) is created by integrating the x (horizontal) values for each depth zi.  Then the integral of p(z) is used to normalize p(z) and produce a probability density function.  The expected value of z using this probability density function produces mean depth.
 
 #### **Plot Type**
 The plot type toggle allows you to switch the map from linear to log 10.
