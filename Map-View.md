@@ -4,6 +4,8 @@
 
 The tab for map view will appear on the right of the application when there is a map view.
 
+There is an icon in the tab next to the Map View label that when clicked will pop out a separate window containing the current map. The main map can then be recreated. This feature will allow you to compare several maps.
+
 #### **Mean Depth**
 
 #### **Plot Type**
