@@ -1,7 +1,7 @@
 ![Plot View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Plot-View.png)
 
-### **Plot View**
-This view will appear on the right of the application window when there is a graph to be plotted.
+### **Plot View** 
+This view will appear on the right side of the application window when there is a graph to be plotted.
 
 There is an icon in the tab next to the Plot View label that when clicked will pop out a separate window containing the current plot. The main plot can then be cleared and a new plot can be created. This feature will allow you to compare several plots.
 
@@ -10,10 +10,11 @@ This checkbox is unchecked by default and will hide the key when checked. It is 
 
 #### **Hold On**
 When the Hold On checkbox is checked, the plot will not be cleared between plots. 
-Note: The plot will clear automatically even if this checkbox is checked if the plotting is incompatible, example: Complex plot followed by a non Complex plot.
+
+**Note:** The plot will clear automatically even if this checkbox is checked if the plotting is incompatible, example: Complex plot followed by a non Complex plot.
 
 #### **Clear All**
-This button will clear all of the plots.
+This button will clear all the plots.
 
 #### **Clear Newest**
 This button will clear the last plot plotted.
