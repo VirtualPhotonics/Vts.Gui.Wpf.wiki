@@ -3,7 +3,7 @@
 ### **Plot View** 
 This view will appear on the right side of the application window when there is a graph to be plotted.
 
-There is an icon in the tab next to the Plot View label that when clicked will pop out a separate window containing the current plot. The main plot can then be cleared and a new plot can be created. This feature will allow you to compare several plots.
+At the top of the plot in the tab next to the Plot View label there is an icon ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.png) that when clicked will pop out a separate window containing the current plot. The main plot can then be cleared and a new plot can be created. This feature will allow you to compare several plots.
 
 #### **Hide Key**
 This checkbox is unchecked by default and will hide the key when checked. It is useful when using the pop out window or plotting multi-axis selection.
