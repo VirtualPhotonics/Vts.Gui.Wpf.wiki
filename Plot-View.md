@@ -1,9 +1,9 @@
 ![Plot View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Plot-View.png)
 
 ### **Plot View** 
-This view will appear on the right side of the application window when there is a graph to be plotted.
+This view will appear on the right side of the application window when there is a reflectance or a spectrum result to be plotted.
 
-There is an icon at the top in the tab next to the Plot View label ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.png) that when clicked will pop out a separate window containing the current plot. The main plot can then be cleared and a new plot can be created. This feature will allow you to compare several plots.
+There is an icon ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.png) at the top in the tab next to the Plot View label that when clicked will pop out a separate window containing the current plot. The main plot can then be cleared and a new plot can be created. This feature will allow you to compare several plots.
 
 #### **Hide Key**
 This checkbox is unchecked by default and will hide the key when checked. It is useful when using the pop out window or plotting multi-axis selection.
