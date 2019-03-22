@@ -13,7 +13,7 @@ The mean depth is calculated using the data from the map plotted.  A probability
 The plot type toggle allows you to switch the map from linear to log 10.  Selecting log 10 is useful for most plots to visualize better the exponential decay of light as it penetrates the tissue.
 
 #### **Auto Scale**
-When Auto Scale is checked the minimum and maximum values for the colormap are disabled and the map view is auto scaled.
+Auto Scale is unchecked by default and the colormap limits are set to Min=1E-9 and Max=1.0. When Auto Scale is checked the minimum and maximum values for the colormap are disabled and their values are determined from the limits of the map data.
 
 #### **Colormap Min & Max**
 The Min and Max values for the colormap will allow you to change the scaling of the Map.
