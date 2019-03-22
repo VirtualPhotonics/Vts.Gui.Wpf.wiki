@@ -10,7 +10,7 @@ There is an icon ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.pn
 The mean depth is calculated using the data from the map plotted.  A probability density function over z (depth) p(z) is created by integrating the x (horizontal) values for each depth zi.  Then the integral of p(z) is used to normalize p(z) and produce a probability density function.  The expected value of z using this probability density function produces mean depth.
 
 #### **Plot Type**
-The plot type toggle allows you to switch the map from linear to log 10.
+The plot type toggle allows you to switch the map from linear to log 10.  Selecting log 10 is useful for most plots to visualize better the exponential decay of light as it penetrates the tissue.
 
 #### **Auto Scale**
 When Auto Scale is checked the minimum and maximum values for the colormap are disabled and the map view is auto scaled.
