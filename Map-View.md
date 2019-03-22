@@ -19,7 +19,7 @@ When Auto Scale is checked the minimum and maximum values for the colormap are d
 The Min and Max values for the colormap will allow you to change the scaling of the Map.
 
 #### **Colormap Type**
-This selection dropdown will let you change the colormap of the map view. The choices are:
+This selection dropdown will let you change the colormap of the map view. The choices which align with MATLAB are:
 * Hot
 * Jet
 * Gray
