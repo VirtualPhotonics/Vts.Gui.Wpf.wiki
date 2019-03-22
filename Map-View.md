@@ -2,7 +2,7 @@
 
 ### **Map View**
 
-The tab for map view will appear on the right of the application when there is a map view.
+The tab for map view will appear on the right of the application when there is a fluence, absorbed energy or photon hitting density result.
 
 There is an icon ![](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/plotpopouticon.png) at the top in the tab next to the Map View label that when clicked will pop out a separate window containing the current map. The main map can then be recreated. This feature will allow you to compare several maps.
 
