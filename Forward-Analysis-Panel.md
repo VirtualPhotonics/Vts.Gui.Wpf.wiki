@@ -40,7 +40,9 @@ Kienle et al. “Noninvasive determination of the optical properties of two-laye
 
 **D. R(fx): Provides results for the spatially resolved diffuse reflectance in the spatial frequency domain (i.e., the spatial Fourier transform of A.)**
 1. **SDA:**
-Provide the prediction developed by Cuccia et al, Journal of Biomedical Optics, March/April 2009
+Provide the prediction developed by Cuccia et al.
+
+**References:** Cuccia, Bevilacqua, Durkin, Ayers and Tromberg, Journal of Biomedical Optics, 14(2):024012, 2009.
 
 **E. R(fx, t): Provides results for temporally-resolved reflectance in the spatial frequency (Fourier-domain).**
 1. **Distributed Line Source:**
