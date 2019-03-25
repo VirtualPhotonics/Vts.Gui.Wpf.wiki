@@ -42,7 +42,7 @@ Kienle et al. “Noninvasive determination of the optical properties of two-laye
 1. **SDA:**
 Provide the prediction developed by Cuccia et al.
 
-**References:** Cuccia, Bevilacqua, Durkin, Ayers and Tromberg, Journal of Biomedical Optics, 14(2):024012, 2009.
+**References:** Cuccia et al., Journal of Biomedical Optics, 14(2):024012, 2009.
 
 **E. R(fx, t): Provides results for temporally-resolved reflectance in the spatial frequency (Fourier-domain).**
 1. **Distributed Line Source:**
