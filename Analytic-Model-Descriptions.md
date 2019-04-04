@@ -1,4 +1,4 @@
-## **Analytic Model Descriptions:**
+## **Analytic Model options on the Forward Solver/Analysis, Fluence/Interrogation Solver and Inverse Solver Panels:**
 **A. R(ρ): Provides solutions for the spatially-resolved diffuse reflectance**
 1. **Standard Diffusion (Analytic - Distributed Line Source):**
 This option provides the R(ρ) for a line of isotropic sources that decays with depth according to the reduced total attenuation coefficient μt'. The solution is constructed from a linear superposition of the solution for a single isotropic point source developed in Haskell et al., 1994 which is arranged in a Source-Image configuration described by Spott and Svaasand, 2000. <br/>
