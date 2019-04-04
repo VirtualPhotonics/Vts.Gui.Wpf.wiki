@@ -2,7 +2,7 @@
 
 ### **Fluence/Interrogation Solver Panel:**
 
-The Fluence/Interrogation Solver Panel enables the user to view fluence maps, absorbed energy maps, and photon hitting density (phd) maps. 
+The Fluence/Interrogation Solver Panel enables the user to view fluence maps, absorbed energy maps, and photon hitting density (PHD) maps. 
 1. **Fwd Solver**: This pull down has some of the options presented on the Forward Solver/Analysis Panel.  Details of the algorithms employed for these solutions can be found on the [Analytic Model Descriptions](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Analytic-Model-Descriptions) page.
 2. **Map Type**: The user selects the type of map of interest.
 * **Fluence (Phi)**: Provides the internal spatial distribution of fluence using the Fwd Solver specified.
