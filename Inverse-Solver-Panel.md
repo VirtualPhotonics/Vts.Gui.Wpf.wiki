@@ -4,7 +4,7 @@
 
 The Inverse Solver Panel enables the user to create simulated measured data, designate an inverse model, initial guess and determine optical properties that best match the measured data with the inverse model.
 
-1. **Fwd Solver and Inv Solver**: The Fwd Solver specifies which model to use to produce simulated measured data.  The Inv Solver specifies which model to use for the inverse model.  The solvers available are those described on the ![Analytic Model Descriptions](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Analytic-Model-Descriptions) page.
+1. **Fwd Solver and Inv Solver**: The Fwd Solver specifies which model to use to produce simulated measured data.  The Inv Solver specifies which model to use for the inverse model.  The solvers available are those described on the [Analytic Model Descriptions](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Analytic-Model-Descriptions) page.
 2. **Solution Domain**:  The options are the same as those described on the Forward/Analysis Solver Panel.
 3. **Detector Positions**:  The options are the same as those described on the Forward/Analysis Solver Panel.
 4. **Optimization Paramters**:  The user selects whether to solve for both mua and mus', mua only, mus' only, or mua, mus' and g.
