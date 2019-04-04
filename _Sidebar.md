@@ -5,7 +5,7 @@
    * [Forward Solver/Analysis Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Forward-Analysis-Panel)
    * [Fluence/Interrogation Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Fluence-Interrogation-Panel)
    * [Inverse Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Inverse-Solver-Panel)
-   * [Analytic Model Descriptions](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Analytic-Models)
+   * [Analytic Models](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Analytic-Models)
    * [Monte Carlo Solver Panel](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Monte-Carlo-Panel)
    * [Plot View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Plot-View)
    * [Map View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Map-View)
