@@ -28,16 +28,16 @@ Germer, C-T., Roggan, A., Ritz, J.P., Isbert, C., Albrecht, D., Müller, G., Buh
 Kitai, T., Miwa, M., Liu, H., Beauvoit, B., Chance, B., and Yamaoka, Y., “Application of near-infrared time-resolved spectroscopy to rat liver–a preliminary report for surgical application” Physics in Medicine and Biology, 44:2049-2061, 1999.
 
 **Hb,HbO2:**
-http://omlc.org/spectra/hemoglobin/summary.html
+https://omlc.org/spectra/hemoglobin/summary.html
 
 **H2O:**
-http://omlc.org/spectra/water/data/hale73.dat
+https://omlc.org/spectra/water/data/hale73.dat
 
 **Fat:**
 Charlotta Eker. Optical characterization of tissue for medical diagnostics. PhD thesis, Lund Institute of Technology, 1999.
 
 **Melanin:**
-http://omlc.org/spectra/melanin/mua.html Jacques McAuliffe plot data
+https://omlc.org/spectra/melanin/mua.html Jacques McAuliffe plot data
 
 **Nigrosin:**
 Sigma-Aldrich Handbook of Chemical Dyes
