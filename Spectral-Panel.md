@@ -31,7 +31,7 @@ Kitai, T., Miwa, M., Liu, H., Beauvoit, B., Chance, B., and Yamaoka, Y., “Appl
 https://omlc.org/spectra/hemoglobin/summary.html
 
 **H2O:**
-https://omlc.org/spectra/water/data/hale73.dat
+https://omlc.org/spectra/water/data/hale73.txt
 
 **Fat:**
 Charlotta Eker. Optical characterization of tissue for medical diagnostics. PhD thesis, Lund Institute of Technology, 1999.
