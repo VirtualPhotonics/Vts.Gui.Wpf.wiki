@@ -5,6 +5,6 @@ The WPF GUI is a port of the [Silverlight GUI](https://virtualphotonics.org/soft
 ![VTS WPF GUI](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/VTS-GUI.png)
 
 ## Quick Start
-In Visual Studio 2010, 2013, 2015, 2017 or 2019 open the file <root>/Vts.Gui.Wpf/Vts.Gui.Wpf.sln
+In Visual Studio 2017 or 2019 open the file <root>/Vts.Gui.Wpf/Vts.Gui.Wpf.sln
 
 Rebuild the application to bring in the nuget packages and run the application.
