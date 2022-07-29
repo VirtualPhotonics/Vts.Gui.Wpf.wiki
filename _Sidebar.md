@@ -10,7 +10,7 @@
    * [Plot View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Plot-View)
    * [Map View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Map-View)
    * [Exporting Data](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data)
-* [Latest Download](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Download)
+* [Latest Download](/VirtualPhotonics/Vts.Gui.Wpf/releases/tag/Version_2.8)
 * [Releases](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
 * [Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
