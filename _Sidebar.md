@@ -12,5 +12,5 @@
    * [Exporting Data](/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data)
 * [Downloads & Latest Release](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
-* [Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
-* [CodePlex Discussion (Archive)](http://virtualphotonics.codeplex.com/discussions)
+* [WPF Discussion](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/discussions)
+* [Archive Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
