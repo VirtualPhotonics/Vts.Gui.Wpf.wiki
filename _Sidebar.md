@@ -13,4 +13,4 @@
 * [Downloads & Latest Release](/VirtualPhotonics/Vts.Gui.Wpf/releases)
 ### Discussions
 * [WPF Discussion](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/discussions)
-* [Archive Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
+* [General Discussion](https://github.com/orgs/VirtualPhotonics/discussions)
