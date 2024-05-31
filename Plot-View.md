@@ -45,3 +45,6 @@ Clicking this button will bring up a file save dialog where you can enter an ima
 
 #### **Export Data**
 Clicking this button will bring up a file save dialog where you can enter a filename to save the plot data as a text file. For more information about processing this file see [Exporting Data](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Exporting-Data).
+
+#### **Additional Built-in Plot Commands**
+![image](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/assets/8517009/59db84bd-1921-4f9b-95ad-3e75ea2153cc)
