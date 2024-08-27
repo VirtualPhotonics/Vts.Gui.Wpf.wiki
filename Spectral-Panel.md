@@ -34,7 +34,7 @@ https://omlc.org/spectra/hemoglobin/summary.html
 https://omlc.org/spectra/water/data/hale73.txt
 
 **Fat:**
-Charlotta Eker. Optical characterization of tissue for medical diagnostics. PhD thesis, Lund Institute of Technology, 1999.
+Charlotta Eker. Optical characterization of tissue for medical diagnostics. PhD thesis, Lund Institute of Technology, 1999 (https://www.atomic.physics.lu.se/fileadmin/atomfysik/Biophotonics/PhD_Theses/PhD_Thesis_Charlotta_Eker.pdf)
 
 **Melanin:**
 https://omlc.org/spectra/melanin/mua.html Jacques McAuliffe plot data
