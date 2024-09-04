@@ -28,25 +28,16 @@ Germer, C-T., Roggan, A., Ritz, J.P., Isbert, C., Albrecht, D., Müller, G., Buh
 Kitai, T., Miwa, M., Liu, H., Beauvoit, B., Chance, B., and Yamaoka, Y., “Application of near-infrared time-resolved spectroscopy to rat liver–a preliminary report for surgical application” Physics in Medicine and Biology, 44:2049-2061, 1999.
 
 **Hb,HbO2:**
-
-250 nm -1000 nm: https://omlc.org/spectra/hemoglobin/summary.html  (Compiled by Scott Prahl using data from W. B. Gratzer, Med. Res. Council Labs, Holly Hill, London and N. Kollias, Wellman Laboratories, Harvard Medical School, Boston)
-
-1001 nm - 1600 nm: https://doi.org/10.1364/BOE.2.000600 (Nachabe et. al, Biomedical Optics Express 2(3) (2011))
+https://omlc.org/spectra/hemoglobin/summary.html
 
 **H2O:**
-
-250 nm - 1600 nm: https://omlc.org/spectra/water/data/segelstein81.txt (D. J. Segelstein, "The complex refractive index of water," University of Missouri-Kansas City, (1981))
+https://omlc.org/spectra/water/data/hale73.txt
 
 **Fat:**
+Charlotta Eker. Optical characterization of tissue for medical diagnostics. PhD thesis, Lund Institute of Technology, 1999 (https://www.atomic.physics.lu.se/fileadmin/atomfysik/Biophotonics/PhD_Theses/PhD_Thesis_Charlotta_Eker.pdf)
 
-429 nm – 1049 nm: https://omlc.org/spectra/fat/fat.txt (van Veen 2004) https://doi.org/10.1364/BIO.2004.SF4 
-
-1050 nm - 1600 nm: https://doi.org/10.1117/1.3454392 (Nachabe et. al., Journal of Biomdical Optics 15(3) (2010))
-
-**Melanin (Skin):**
-
-250 nm - 1600 nm:https://omlc.org/spectra/melanin/mua.html Jacques McAuliffe plot data
+**Melanin:**
+https://omlc.org/spectra/melanin/mua.html Jacques McAuliffe plot data
 
 **Nigrosin:**
-
-600 nm - 1000 nm: Sigma-Aldrich Handbook of Chemical Dyes
+Sigma-Aldrich Handbook of Chemical Dyes
