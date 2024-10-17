@@ -1,4 +1,4 @@
-# Virtual Tissue Simulator (VTS) WPF Application
+# VTS (Virtual Tissue Simulator) GUI Application
 
 The WPF GUI is a port of the [Silverlight GUI](https://virtualphotonics.org/software-silverlight-gui) to WPF (Windows Presentation Foundation). This application uses the VTS library from [NuGet](https://www.nuget.org/packages/VirtualPhotonics.Vts/) and has all the original functionality of the Silverlight GUI plus additional features and bug fixes. For more information about these additional features, look at the release notes for each of the [releases](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases). It runs on the Windows platform.
 
