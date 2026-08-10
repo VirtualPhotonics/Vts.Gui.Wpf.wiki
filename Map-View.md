@@ -1,4 +1,4 @@
-![Map View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Map-View.png)
+<img alt="Map View" src="/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Map-View.png" width="60%" />
 
 ### **Map View**
 
