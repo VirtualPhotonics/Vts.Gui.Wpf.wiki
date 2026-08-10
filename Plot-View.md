@@ -1,4 +1,4 @@
-![Plot View](/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Plot-View.png)
+<img alt="Plot View" src="/VirtualPhotonics/Vts.Gui.Wpf/wiki/images/WPF-Plot-View.png" width="60%" />
 
 ### **Plot View** 
 This view will appear on the right side of the application window when there is a reflectance or a spectrum result to be plotted.
